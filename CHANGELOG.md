@@ -1,7 +1,7 @@
 # Changelog
 
 Versions of `sattleme-checkout` ([semantic versioning](https://semver.org)). Each names the
-version of the [specification](https://github.com/sattleme/checkout-spec) it implements.
+version of the [specification](https://github.com/SwissBitcoinPay/checkout-spec) it implements.
 
 ## 1.0.0
 
