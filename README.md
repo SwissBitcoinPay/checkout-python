@@ -3,9 +3,9 @@
 Take Lightning and on-chain payments for a [sattle.me](https://sattle.me) merchant from an online
 shop's server, in Python.
 
-It implements the [sattle.me checkout specification](https://github.com/sattleme/checkout-spec)
-**1.0.0** (protocol 1), pinned in [`spec/`](https://github.com/sattleme/checkout-python/tree/main/spec)
-([`spec/PIN.json`](https://github.com/sattleme/checkout-python/blob/main/spec/PIN.json)): with the
+It implements the [sattle.me checkout specification](https://github.com/SwissBitcoinPay/checkout-spec)
+**1.0.0** (protocol 1), pinned in [`spec/`](https://github.com/SwissBitcoinPay/checkout-python/tree/main/spec)
+([`spec/PIN.json`](https://github.com/SwissBitcoinPay/checkout-python/blob/main/spec/PIN.json)): with the
 integration's secret key alone, your server makes the invoice of each order (a Lightning invoice,
 a deposit address of the merchant's wallet, or both), declares it in the merchant's registry on
 the merchant's Nostr relays, and checks its payment. sattle.me runs no server and no API:
@@ -537,7 +537,7 @@ exhaust the server's memory with them) and below 18.
   its own, `http` to a host of a local network and an IPv4 address included: a server that holds
   the keys of several merchants restricts what it can reach to public addresses (see
   [The merchant's Bitcoin node](#the-merchants-bitcoin-node), Security).
-- **Reports**: [SECURITY.md](https://github.com/sattleme/checkout-python/blob/main/SECURITY.md).
+- **Reports**: [SECURITY.md](https://github.com/SwissBitcoinPay/checkout-python/blob/main/SECURITY.md).
 
 ## Known limits
 
@@ -586,10 +586,10 @@ exhaust the server's memory with them) and below 18.
 
 ## The specification
 
-[`spec/`](https://github.com/sattleme/checkout-python/tree/main/spec) holds the files of
+[`spec/`](https://github.com/SwissBitcoinPay/checkout-python/tree/main/spec) holds the files of
 the specification, unchanged, at commit `1bd7966d0cff77c2538c00e8929b65f0796d9220` (version 1.0.0)
 with their SHA-256 in
-[`spec/PIN.json`](https://github.com/sattleme/checkout-python/blob/main/spec/PIN.json);
+[`spec/PIN.json`](https://github.com/SwissBitcoinPay/checkout-python/blob/main/spec/PIN.json);
 `tests/test_spec_pin.py` fails on any difference, and every
 vector file is read by a test. To follow a new version:
 
@@ -599,7 +599,7 @@ python scripts/pin_spec.py /path/to/a/checkout-spec/clone <commit>
 
 then update the code until the new vectors pass, in one pull request. A disagreement between the
 specification and this package is reported to
-[checkout-spec](https://github.com/sattleme/checkout-spec) (privately, by its
+[checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec) (privately, by its
 SECURITY.md, for anything that could cost a merchant money or leak a key).
 
 ## Development
@@ -617,10 +617,10 @@ uv run --locked mypy
 
 Releases are the maintainers' only: a maintainer pushes a tag `vX.Y.Z` (the version of
 `pyproject.toml`) on a commit of `main`;
-[`release.yml`](https://github.com/sattleme/checkout-python/blob/main/.github/workflows/release.yml) runs the
+[`release.yml`](https://github.com/SwissBitcoinPay/checkout-python/blob/main/.github/workflows/release.yml) runs the
 CI again, checks the tag, builds the package from the lockfile, and publishes it to PyPI by
 trusted publishing, in the `pypi` environment, once a maintainer approves.
 
 ## License
 
-MIT, see [LICENSE](https://github.com/sattleme/checkout-python/blob/main/LICENSE).
+MIT, see [LICENSE](https://github.com/SwissBitcoinPay/checkout-python/blob/main/LICENSE).

@@ -36,11 +36,11 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/sattleme/checkout-python"
-Source = "https://github.com/sattleme/checkout-python"
-Changelog = "https://github.com/sattleme/checkout-python/blob/main/CHANGELOG.md"
-Issues = "https://github.com/sattleme/checkout-python/issues"
-Specification = "https://github.com/sattleme/checkout-spec"
+Homepage = "https://github.com/SwissBitcoinPay/checkout-python"
+Source = "https://github.com/SwissBitcoinPay/checkout-python"
+Changelog = "https://github.com/SwissBitcoinPay/checkout-python/blob/main/CHANGELOG.md"
+Issues = "https://github.com/SwissBitcoinPay/checkout-python/issues"
+Specification = "https://github.com/SwissBitcoinPay/checkout-spec"
 
 [dependency-groups]
 dev = [

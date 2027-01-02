@@ -22,7 +22,7 @@ Do not test against real merchants' funds or keys.
   derived from it, or departs from the specification it implements in a way that could cost a
   merchant money.
 - A flaw of the specification itself (a rule that, followed as written, is unsafe) goes to
-  [checkout-spec](https://github.com/sattleme/checkout-spec/blob/main/SECURITY.md), through
+  [checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec/blob/main/SECURITY.md), through
   its own private channels.
 - A flaw of a dependency goes to that dependency's maintainers; tell us too, so that we pin a
   fixed version.
